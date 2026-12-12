@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MEDS 5420: Genomics Practicum, Spring 2027</title>
+<style>
+  :root { --ink:#1b2430; --muted:#5b6674; --line:#dde2e8; --accent:#0e2a47; --bg:#f7f8fa; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:var(--accent); color:#fff; padding:2.5rem 1.25rem; }
+  .wrap { max-width:860px; margin:0 auto; }
+  header h1 { margin:0 0 .25rem; font-size:1.9rem; }
+  header p { margin:0; opacity:.85; }
+  main { padding:1.5rem 1.25rem 3rem; }
+  section { margin-bottom:2.25rem; }
+  h2 { font-size:1.25rem; border-bottom:2px solid var(--line); padding-bottom:.35rem; }
+  ul.lectures { list-style:none; padding:0; margin:0; }
+  ul.lectures li { background:#fff; border:1px solid var(--line); border-radius:8px; margin-bottom:.6rem; }
+  ul.lectures a { display:flex; gap:1rem; align-items:baseline; padding:.8rem 1rem; color:inherit; text-decoration:none; }
+  ul.lectures a:hover { background:#eef3f8; border-radius:8px; }
+  .num { font-weight:700; color:var(--accent); min-width:6.5rem; }
+  .desc { color:var(--muted); font-size:.92rem; }
+  table { width:100%; border-collapse:collapse; background:#fff; font-size:.92rem; }
+  th, td { text-align:left; padding:.4rem .6rem; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:#eef1f5; }
+  tr.break td { background:#fff6e0; font-weight:600; }
+  .who { white-space:nowrap; color:var(--muted); }
+  footer { color:var(--muted); font-size:.85rem; padding:0 1.25rem 2rem; }
+  a { color:#0b5cab; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>MEDS 5420: Genomics Practicum</h1>
+  <p>Spring 2027 &middot; Mon/Wed 1&ndash;3 pm &middot; UConn Health</p>
+</div></header>
+<main><div class="wrap">
+
+<section>
+  <h2>About</h2>
+  <p>Hands-on training in the command line and in the analysis of high-throughput sequencing data. Instructors: Pedro Miura, Michael Guertin (co-director), Dongyuan Song and Zhiping Zhang.</p>
+</section>
+
+<section>
+  <h2>Command line lectures</h2>
+  <ul class="lectures">
+    <li><a href="Lecture_1/Lecture_1.html"><span class="num">Lecture 1</span><span>The terminal and shell, and directory structure</span></a></li>
+    <li><a href="Lecture_2/Lecture_2.html"><span class="num">Lecture 2</span><span>Folders, paths, copying and moving files, pipes, wildcards, redirection, tar</span></a></li>
+    <li><a href="Lecture_3/Lecture_3.html"><span class="num">Lecture 3</span><span>grep and regular expressions, find, shell variables</span></a></li>
+    <li><a href="Lecture_4/Lecture_4.html"><span class="num">Lecture 4</span><span>Scripting and for loops, downloads, cut, sort, uniq, awk</span></a></li>
+    <li><a href="Lecture_5/Lecture_5.html"><span class="num">Lecture 5</span><span>Xanadu cluster: logging in with ssh and moving files</span></a></li>
+    <li><a href="Lecture_6/Lecture_6.html"><span class="num">Lecture 6</span><span>Interactive sessions, SLURM batch scripts, installing programs</span></a></li>
+  </ul>
+  <p class="desc">Later lectures will be added as the semester is built out.</p>
+</section>
+
+<section>
+  <h2>Schedule</h2>
+  <table>
+    <thead><tr><th>Date</th><th>Topic</th><th>Due / notes</th><th>Instructor</th></tr></thead>
+    <tbody>
+      <tr><td>Jan 20</td><td>Molecular genomics and high-throughput sequencing overview</td><td></td><td class="who">Mike</td></tr>
+      <tr><td>Jan 25</td><td>Command line: directories, head, wc</td><td></td><td class="who">Pedro</td></tr>
+      <tr><td>Jan 27</td><td>Command line: pipes, compression, grep</td><td></td><td class="who">Pedro</td></tr>
+      <tr><td>Feb 1</td><td>Command line: find, cut, variables, scripting, permissions</td><td>Homework 1 assigned</td><td class="who">Pedro</td></tr>
+      <tr><td>Feb 3</td><td>Command line: awk</td><td></td><td class="who">Pedro</td></tr>
+      <tr><td>Feb 8</td><td>Command line: logical operators, loops, Xanadu</td><td></td><td class="who">Pedro</td></tr>
+      <tr><td>Feb 10</td><td>Command line: batch scripts, interactive sessions, software installs</td><td></td><td class="who">Mike</td></tr>
+      <tr><td>Feb 15</td><td>Illumina data format, QC and preprocessing</td><td>HW1 due</td><td class="who">Mike</td></tr>
+      <tr><td>Feb 17</td><td>Illumina preprocessing: fastx tools</td><td></td><td class="who">Mike</td></tr>
+      <tr><td>Feb 22</td><td>Aligning Illumina data</td><td>Homework 2 assigned</td><td class="who">Mike</td></tr>
+      <tr><td>Feb 24</td><td>Transcription factors and ChIP-seq</td><td></td><td class="who">Mike</td></tr>
+      <tr><td>Mar 1</td><td>Post-mapping processing: samtools, bedtools, UCSC genome browser</td><td></td><td class="who">Mike</td></tr>
+      <tr><td>Mar 3</td><td>ChIP-seq: peak calling and bedtools</td><td></td><td class="who">Mike</td></tr>
+      <tr><td>Mar 8</td><td>ChIP-seq: peak analysis with awk; motif analysis</td><td>HW2 due; midterm assigned</td><td class="who">Mike</td></tr>
+      <tr><td>Mar 10</td><td>ChIP-seq analysis</td><td></td><td class="who">Mike</td></tr>
+      <tr class="break"><td>Mar 15, 17</td><td colspan="3">Spring break</td></tr>
+      <tr><td>Mar 22</td><td>Intro to R and RStudio</td><td>Assignment 1 due Mar 26</td><td class="who">Pedro</td></tr>
+      <tr><td>Mar 24</td><td>Plotting with R (ggplot2)</td><td></td><td class="who">Pedro</td></tr>
+      <tr><td>Mar 29</td><td>R loops and functions; RNA-seq overview</td><td>Assignment 2 (group) due Apr 1</td><td class="who">Pedro</td></tr>
+      <tr><td>Mar 31</td><td>RNA-seq analysis, Part I</td><td></td><td class="who">Pedro</td></tr>
+      <tr><td>Apr 5</td><td>RNA-seq analysis, Part II</td><td>Assignment 3 (IGV screenshots) due Apr 20</td><td class="who">Pedro</td></tr>
+      <tr><td>Apr 7</td><td>RNA-seq analysis, Part III</td><td></td><td class="who">Pedro</td></tr>
+      <tr><td>Apr 12, 14, 19</td><td>Single-cell RNA-seq</td><td></td><td class="who">Dongyuan</td></tr>
+      <tr><td>Apr 21, 26</td><td>Long-read RNA-seq analysis</td><td></td><td class="who">Zhiping</td></tr>
+      <tr><td>Apr 28</td><td>Final project presentations</td><td></td><td class="who">Pedro</td></tr>
+    </tbody>
+  </table>
+  <p class="desc">Schedule is a draft and may change. Presidents' Day (Feb 15) falls on a class day.</p>
+</section>
+
+<section>
+  <h2>Links</h2>
+  <ul>
+    <li><a href="https://github.com/UConnMiura/Miura_MEDS5420">Course repository on GitHub</a></li>
+  </ul>
+</section>
+
+</div></main>
+<footer><div class="wrap">University of Connecticut &middot; MEDS 5420</div></footer>
+</body>
+</html>
